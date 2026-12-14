@@ -1,0 +1,153 @@
+ 1. Variables, Data Types & Type Casting
+
+ 2. Operators & Bitwise Operations
+
+ 3. Control Flow (if-else, switch)
+
+ 4. Loops (for, while, do-while)
+
+ 5. Functions, Pass by Value & Pass by Reference
+
+ 6. Arrays, 2D Matrices & std::string
+
+ 7. Pointers, References & Pointer Arithmetic
+
+ 8. Dynamic Memory Management (new, delete)
+
+ 9. struct, enum, & enum class
+
+ 10. Object-Oriented Programming (Classes, Objects, Encapsulation)
+
+ 11. Constructors, Destructors & Copy Semantics
+
+ 12. Inheritance & Polymorphism (virtual functions, Overloading)
+
+ 13. Abstraction & Interfaces (Pure Virtual Functions)
+
+ 14. Time & Space Complexity (Big O Notation)
+
+ 15. Recursion & Backtracking
+
+ 16. Searching & Sorting Algorithms (Binary Search, Merge Sort, Quick Sort)
+
+ 17. Two Pointers & Sliding Window Techniques
+ 
+ 18. Linked Lists (Singly, Doubly, Circular)
+ 
+ 19. Stacks & Queues (Circular Queue, Deque, Monotonic Stack)
+ 
+ 20. Hashing & Hash Maps (unordered_map, unordered_set)
+
+ 21. Trees & Binary Search Trees (BST, Traversals: Inorder, Preorder, Postorder, Level Order)
+
+ 22. Heaps & Priority Queues (Min-Heap, Max-Heap)
+
+ 23. Spatial Data Structures (KD-Tree, Quadtree, Octree — for 3D sensors/LiDAR)
+
+ 24. Graphs & Graph Traversals (Adjacency List/Matrix, BFS, DFS, Topological Sort)
+
+ 25. Shortest Path & Robotics Path Planning Algorithms (Dijkstra, A*, Bellman-Ford, RRT/RRT*)
+
+ 26. Greedy Algorithms & Dynamic Programming (DP)
+
+ 27. STL Containers, Iterators & Algorithms (vector, array, map, set, sort, find, transform)
+
+ 28. Smart Pointers (unique_ptr, shared_ptr, weak_ptr) & RAII
+
+ 29. Templates & Generic Programming
+
+ 30. Lambda Expressions & std::function (Callbacks)
+
+ 31. Move Semantics (std::move, Rvalue References)
+
+ 32. Exception Handling & File I/O (fstream)
+
+ 33. Linear Algebra Libraries (Eigen — Matrices, Vectors, Quaternions, Transformations)
+
+ 34. State Estimation & Control Math (PID Controller, Kalman Filter / EKF in C++)
+
+ 35. Multithreading & Concurrency (std::thread, std::mutex, std::atomic, Condition Variables)
+
+ 36. Real-Time & Deterministic Memory Management (Memory Pools, Ring Buffers, Zero-Allocation Loops)
+
+ 37. Hardware Communication & Serialization (Serial/UART, Socket Programming TCP/UDP, Protobuf/JSON)
+
+ 38. ROS 2 C++ Client Library (rclcpp — Nodes, Topics, Services, Actions, TF2)
+
+ 39. Build Systems & Cross-Compilation (CMake, colcon)
+
+ 40. Debugging, Profiling & Static Analysis (GDB, Valgrind, AddressSanitizer, clang-tidy)
+
+ 41. Unit Testing (GoogleTest / GTest)
+
+ 42. Robotics Design Patterns (State Machine, Publisher-Subscriber, Singleton, Factory)
+
+
+//  ################################################## DETAILS  #############################################
+
+
+### 1. C++ Basics & OOP
+ 1. **Variables, Data Types & Type Casting:** Data store karne wale containers (int, double, bool, char) aur ek type ko doosre mein badalne ka tareeqa (static_cast, dynamic_cast).
+ 2. **Operators & Bitwise Operations:** Math/logic/comparison operators aur bitwise operators (&, |, ^, ~, <<, >>) jo bits aur hardware registers par kaam karte hain.
+ 3. **Control Flow (if-else, switch):** Conditions (if-else) ya fixed values (switch) ke mutabiq code ka flow decide karna.
+ 4. **Loops (for, while, do-while):** Kisi kaam ko bar-bar repeat karna jab tak condition true ho ya count poora na ho.
+ 5. **Functions, Pass by Value & Pass by Reference:** Reusable code blocks. *Pass by value* copy bhejta hai, *pass by reference* (&) original data ko directly update karne deta hai.
+ 6. **Arrays, 2D Matrices & std::string:** 1D/2D fixed-size contiguous elements aur dynamic text handling ke liye std::string.
+ 7. **Pointers, References & Pointer Arithmetic:** Pointers memory addresses hold karte hain (*, &) aur un mein aage-peeche move kiya ja sakta hai; references existing variable ka alias hain.
+ 8. **Dynamic Memory Management (new, delete):** Heap par runtime mein memory lena (new) aur wapas karna (delete).
+ 9. **struct, enum, & enum class:** struct related fields group karta hai; enum aur type-safe enum class named constants/states define karte hain.
+ 10. **Object-Oriented Programming:** class (blueprint) aur object (instance), saath mein encapsulation (private/public/protected) se data protect karna.
+ 11. **Constructors, Destructors & Copy Semantics:** Object creation (constructor), cleanup (destructor), aur copy behavior (shallow vs. deep copy).
+ 12. **Inheritance & Polymorphism:** Ek class doosri se inherit karti hai; virtual/override se runtime polymorphism aur overloading se multiple signatures bante hain.
+ 13. **Abstraction & Interfaces:** Zaroori details dikhana aur pure virtual functions (= 0) se interfaces/abstract base classes banana.
+
+
+
+
+
+ ### 2. Core & Spatial DSA
+
+ 14. **Time & Space Complexity (Big O):** Algorithm ki speed aur memory growth ka scale-based andaza (O(1), O(log n), O(n), O(n log n), O(n^2)).
+ 15. **Recursion & Backtracking:** Function ka khud ko call karna (*recursion*) aur sab options try karke galat raaste se peeche hatna (*backtracking*).
+ 16. **Searching & Sorting Algorithms:** Sorted data mein fast search (Binary Search) aur data arrange karne ke tareeqe (Merge Sort, Quick Sort).
+ 17. **Two Pointers & Sliding Window:** Arrays/strings mein do index pointers ya ek moving window se subarrays/pairs ki problems fast solve karna.
+ 18. **Linked Lists:** Nodes ka chain (Singly, Doubly, Circular) jahan insert/delete pointers ke zariye hota hai.
+ 19. **Stacks & Queues:** LIFO (Stack, Monotonic Stack) aur FIFO (Queue, Circular Queue, Deque) data structures.
+ 20. **Hashing & Hash Maps:** Key-value lookup aur unique items ke liye hash tables (unordered_map, unordered_set).
+ 21. **Trees & Binary Search Trees (BST):** Hierarchical tree structures, BST ordering, aur traversals (Inorder, Preorder, Postorder, Level Order).
+ 22. **Heaps & Priority Queues:** Sabse chhote (Min-Heap) ya sabse bare (Max-Heap) element ko fast nikalne ke liye heap-based priority queue.
+ 23. **Spatial Data Structures:** 2D/3D space aur sensor/LiDAR points ki fast spatial search ke liye KD-Tree, Quadtree, aur Octree.
+ 24. **Graphs & Graph Traversals:** Nodes/edges se networks model karna (Adjacency List/Matrix) aur BFS, DFS, Topological Sort se traverse karna.
+ 25. **Shortest Path & Robotics Path Planning:** Best route ya collision-free path nikalne ke algorithms—Dijkstra, A*, Bellman-Ford, aur sampling-based RRT/RRT*.
+ 26. **Greedy Algorithms & Dynamic Programming:** Har step par best choice (*Greedy*) aur overlapping subproblems ko cache/table mein save karke solve karna (*DP*).
+
+
+
+
+
+ ### 3. Modern C++ & STL
+
+ 27. **STL Containers, Iterators & Algorithms:** Ready-made data structures (vector, array, map, set), iterators, aur sort, find, transform jaise algorithms.
+ 28. **Smart Pointers & RAII:** Scope ke hisab se automatic resource management (*RAII*) aur unique_ptr, shared_ptr, weak_ptr se memory leaks kam karna.
+ 29. **Templates & Generic Programming:** Type-independent code (template <typename T>) likhna jo mukhtalif types ke saath kaam kare.
+ 30. **Lambda Expressions & std::function:** Chhote inline functions (lambdas) aur callbacks store/call karne ke liye std::function.
+ 31. **Move Semantics:** Temporary objects (rvalue references &&, std::move) ka data copy karne ke bajaye transfer karke speed barhana.
+ 32. **Exception Handling & File I/O:** Runtime errors ko try/catch/throw se handle karna aur fstream se files read/write karna.
+
+
+
+
+
+ ### 4. Robotics Math, ROS 2 & Systems
+
+ 33. **Linear Algebra Libraries (Eigen):** Matrices, vectors, transformations, aur quaternions ke fast operations ke liye library.
+ 34. **State Estimation & Control Math:** Smooth actuator control ke liye PID aur noisy sensor data se state estimate karne ke liye Kalman Filter / EKF.
+ 35. **Multithreading & Concurrency:** Parallel threads (std::thread) chalana aur shared data ko std::mutex, std::atomic, aur condition_variable se safe rakhna.
+ 36. **Real-Time & Deterministic Memory Management:** Real-time loops mein unpredictable delays rokne ke liye Memory Pools, Ring Buffers, aur zero-allocation practices.
+ 37. **Hardware Communication & Serialization:** Devices/network ke liye Serial/UART aur TCP/UDP sockets, aur data format karne ke liye Protobuf/JSON.
+ 38. **ROS 2 C++ Client Library (rclcpp):** ROS 2 nodes banana aur Topics, Services, Actions, aur TF2 coordinate transforms use karna.
+ 39. **Build Systems & Cross-Compilation:** CMake se C++ projects/cross-compilation build karna aur colcon se ROS 2 packages build karna.
+ 40. **Debugging, Profiling & Static Analysis:** Crashes aur bugs ke liye GDB, memory/race issues ke liye Valgrind/AddressSanitizer, aur code checks ke liye clang-tidy.
+ 41. **Unit Testing (GoogleTest):** Code ke chhote hisson ke automated tests likhna taake bugs jaldi pakre jayein.
+ 42. **Robotics Design Patterns:** Standard software architectures—State Machine, Publisher-Subscriber, Singleton, aur Factory.
+Kya aap kisi ek topic ko thori detail aur simple example ke saath samajhna chahte hain?
